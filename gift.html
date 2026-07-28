@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Maryam ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,Arial;
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(135deg,#ff5fa2,#8e44ad);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:15px;
+overflow-y:auto;
+}
+
+
+.card{
+width:95%;
+max-width:420px;
+background:rgba(255,255,255,.18);
+padding:20px;
+border-radius:30px;
+text-align:center;
+backdrop-filter:blur(10px);
+margin:20px 0;
+}
+
+
+h1{
+font-size:27px;
+margin-bottom:15px;
+}
+
+
+.photo img{
+width:55%;
+max-width:220px;
+border-radius:25px;
+margin:10px;
+box-shadow:0 0 20px white;
+}
+
+
+/* الأغنية */
+
+.music-box{
+background:rgba(255,255,255,.15);
+padding:15px;
+border-radius:20px;
+margin:15px 0;
+}
+
+
+.music-box p{
+font-size:18px;
+margin-bottom:10px;
+}
+
+
+.music-box button{
+background:#ff176d;
+color:white;
+border:0;
+padding:10px 20px;
+border-radius:20px;
+margin:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+
+.message{
+font-size:17px;
+line-height:2;
+padding:15px;
+background:rgba(255,255,255,.08);
+border-radius:20px;
+}
+
+
+.heart{
+position:fixed;
+bottom:-20px;
+animation:up 7s linear infinite;
+}
+
+
+@keyframes up{
+
+to{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+
+<h1>
+Happy Birthday Maryam 🎂❤️
+</h1>
+
+
+<div class="photo">
+
+<img src="images/1.png">
+
+</div>
+
+
+
+<div class="music-box">
+
+<p>🎵 My Love Song ❤️</p>
+
+
+<button onclick="playMusic()">▶️ تشغيل</button>
+
+<button onclick="pauseMusic()">⏸️ إيقاف</button>
+
+
+<audio id="song" loop>
+
+<source src="music/mp3.mp3" type="audio/mpeg">
+
+</audio>
+
+
+</div>
+
+
+
+
+<div class="message">
+
+يا مريم ❤️
+
+<br><br>
+
+12/8 اليوم اللي اتولدت فيه أجمل بنت دخلت حياتي.
+
+<br><br>
+
+كل سنة وانتي بخير يا حبيبتي،
+كل سنة وانتي الفرحة اللي بتخلي أيامي أحلى.
+
+<br><br>
+
+يا بنتي ❤️
+
+<br><br>
+
+وجودك في حياتي حاجة كبيرة أوي،
+وبحب ضحكتك وكلامك وكل تفاصيلك.
+
+<br><br>
+
+بتمنى أشوفك دايمًا مبسوطة،
+وتحققي كل أحلامك،
+وأفضل جنبك في كل خطوة.
+
+<br><br>
+
+شكرًا إنك في حياتي يا مريم ❤️
+
+<br><br>
+
+كل سنة وانتي حبيبتي وروح قلبي 👑
+
+<br><br>
+
+Happy Birthday My Princess ❤️
+
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+let song=document.getElementById("song");
+
+
+function playMusic(){
+
+song.play();
+
+}
+
+
+function pauseMusic(){
+
+song.pause();
+
+}
+
+
+
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize=(15+Math.random()*25)+"px";
+
+h.style.animationDuration=(3+Math.random()*6)+"s";
+
+document.body.appendChild(h);
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
